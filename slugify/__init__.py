@@ -8,3 +8,5 @@ from .__version__ import __url__
 from .__version__ import __license__
 from .__version__ import __copyright__
 from .__version__ import __version__
+
+from .custom import slugify_filename
